@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DentaCare | عيادة أسنان</title>
+<meta name="description" content="عيادة أسنان متكاملة: تنظيف، تبييض، تقويم، زراعة. احجز موعدك الآن.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap bar">
+    <a class="logo" href="#home"><span class="mark"></span>DentaCare</a>
+    <button class="burger" aria-label="القائمة" aria-expanded="false">☰</button>
+    <nav id="nav">
+      <a href="#services">الخدمات</a>
+      <a href="#team">الأطباء</a>
+      <a href="#gallery">قبل وبعد</a>
+      <a href="#prices">الأسعار</a>
+      <a href="#faq">أسئلة شائعة</a>
+      <a href="#contact">تواصل معنا</a>
+      <button class="dir" id="dirBtn" type="button">EN</button>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div class="wrap hero-grid">
+    <div>
+      <h1>ابتسامة صحية تبدأ من زيارة واحدة</h1>
+      <p class="lead">فحص شامل، علاج بدون ألم، وأسعار واضحة قبل البدء. نستقبلكم يومياً من التاسعة صباحاً حتى التاسعة مساءً.</p>
+      <ul class="facts">
+        <li><b>+12</b> سنة خبرة</li>
+        <li><b>+8,000</b> مريض راضٍ</li>
+        <li><b>30</b> دقيقة متوسط الجلسة</li>
+      </ul>
+      <svg class="tooth" viewBox="0 0 120 120" aria-hidden="true"><path d="M60 12c-10-8-30-6-36 10-5 14 2 26 5 40 3 16 4 40 14 40 8 0 8-24 17-24s9 24 17 24c10 0 11-24 14-40 3-14 10-26 5-40-6-16-26-18-36-10z" fill="#fff" stroke="#1b7f79" stroke-width="4" stroke-linejoin="round"/><path d="M44 34c4-4 10-4 14-1" fill="none" stroke="#cfe9f1" stroke-width="5" stroke-linecap="round"/></svg>
+    </div>
+    <form class="book" id="bookForm">
+      <h2>احجز موعدك</h2>
+      <div class="row"><label>الاسم<input name="name" required autocomplete="name"></label>
+      <label>رقم الجوال<input name="phone" type="tel" required autocomplete="tel"></label></div>
+      <div class="row"><label>الخدمة
+        <select name="service">
+          <option>فحص وتنظيف</option><option>تبييض الأسنان</option>
+          <option>تقويم</option><option>زراعة</option><option>حشو وعلاج عصب</option>
+        </select>
+      </label>
+      <label>التاريخ<input name="date" type="date" required></label></div>
+      <button class="btn" type="submit">أرسل الطلب عبر واتساب</button>
+      <p class="hint" id="formMsg" role="status"></p>
+    </form>
+  </div>
+</section>
+
+<section id="services">
+  <div class="wrap">
+    <h2 class="sec">خدماتنا</h2>
+    <div class="grid3">
+      <article><svg viewBox="0 0 24 24"><path d="M12 3l2.5 5.5L20 9l-4 4 1 6-5-3-5 3 1-6-4-4 5.5-.5z"/></svg><h3>تنظيف وتبييض</h3><p>إزالة الجير والتصبغات وتبييض آمن يدوم أطول.</p></article>
+      <article><svg viewBox="0 0 24 24"><path d="M4 8h16M4 12h16M4 16h16"/></svg><h3>تقويم الأسنان</h3><p>تقويم معدني وشفاف حسب حالتك وميزانيتك.</p></article>
+      <article><svg viewBox="0 0 24 24"><path d="M12 3v18M7 8l5-5 5 5"/></svg><h3>زراعة الأسنان</h3><p>زرعات عالية الجودة مع خطة علاج واضحة.</p></article>
+      <article><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/></svg><h3>حشو وعلاج عصب</h3><p>علاج بتخدير موضعي وجلسات قصيرة.</p></article>
+      <article><svg viewBox="0 0 24 24"><path d="M12 21s-7-4.5-7-10a4 4 0 017-2.5A4 4 0 0119 11c0 5.5-7 10-7 10z"/></svg><h3>أسنان الأطفال</h3><p>بيئة هادئة تجعل الطفل يحب زيارة العيادة.</p></article>
+      <article><svg viewBox="0 0 24 24"><path d="M5 12l4 4 10-10"/></svg><h3>ابتسامة هوليود</h3><p>قشور خزفية بتصميم يناسب ملامح وجهك.</p></article>
+    </div>
+  </div>
+</section>
+
+<section id="team" class="alt">
+  <div class="wrap">
+    <h2 class="sec">فريق الأطباء</h2>
+    <div class="grid3">
+      <article class="doc"><span class="av">أ</span><h3>د. أحمد الكريم</h3><p>استشاري زراعة وجراحة الفم</p></article>
+      <article class="doc"><span class="av">س</span><h3>د. سارة المنصور</h3><p>أخصائية تقويم الأسنان</p></article>
+      <article class="doc"><span class="av">ع</span><h3>د. عمر الحداد</h3><p>أخصائي علاج الجذور والتجميل</p></article>
+    </div>
+  </div>
+</section>
+
+<section id="gallery" class="alt">
+  <div class="wrap">
+    <h2 class="sec">نتائج قبل وبعد</h2>
+    <div class="grid3">
+      <figure class="ba"><div class="pair"><span class="b">قبل</span><span class="a">بعد</span></div><figcaption>تبييض الأسنان، جلسة واحدة</figcaption></figure>
+      <figure class="ba"><div class="pair"><span class="b">قبل</span><span class="a">بعد</span></div><figcaption>تقويم شفاف، 8 أشهر</figcaption></figure>
+      <figure class="ba"><div class="pair"><span class="b">قبل</span><span class="a">بعد</span></div><figcaption>قشور خزفية</figcaption></figure>
+    </div>
+    <p class="hint">استبدل المربعات بصورك: ضع صورة داخل كل span أو غيّر background في style.css (.ba .b و .ba .a).</p>
+  </div>
+</section>
+
+<section id="reviews">
+  <div class="wrap">
+    <h2 class="sec">آراء المرضى</h2>
+    <div class="grid3">
+      <article><p>"الطبيب شرح لي الخطة والسعر قبل البدء، ولم أشعر بأي ألم."</p><h3>محمد ع.</h3></article>
+      <article><p>"ابني كان يخاف الأطباء، وخرج من العيادة مبتسماً."</p><h3>نور ح.</h3></article>
+      <article><p>"مواعيد دقيقة ونظافة عالية. أنصح بها."</p><h3>ليث ك.</h3></article>
+    </div>
+  </div>
+</section>
+
+<section id="prices">
+  <div class="wrap narrow">
+    <h2 class="sec">الأسعار</h2>
+    <table>
+      <tr><td>الفحص والاستشارة</td><td>مجاناً</td></tr>
+      <tr><td>تنظيف الأسنان</td><td>$25</td></tr>
+      <tr><td>حشو تجميلي</td><td>$40</td></tr>
+      <tr><td>تبييض الأسنان</td><td>$120</td></tr>
+      <tr><td>زراعة سن واحد</td><td>$450</td></tr>
+    </table>
+    <p class="hint">الأسعار تجريبية، عدّلها من ملف index.html.</p>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap narrow">
+    <h2 class="sec">أسئلة شائعة</h2>
+    <details><summary>هل الفحص الأول مجاني؟</summary><p>نعم، الفحص والاستشارة الأولى مجانيان.</p></details>
+    <details><summary>هل العلاج مؤلم؟</summary><p>نستخدم التخدير الموضعي، ومعظم المرضى لا يشعرون بألم.</p></details>
+    <details><summary>كم تستغرق جلسة التبييض؟</summary><p>نحو 60 دقيقة في جلسة واحدة.</p></details>
+    <details><summary>هل أستطيع تغيير موعدي؟</summary><p>نعم، أخبرنا قبل 24 ساعة عبر واتساب.</p></details>
+  </div>
+</section>
+
+<section id="contact" class="alt">
+  <div class="wrap narrow">
+    <h2 class="sec">تواصل معنا</h2>
+    <p>العنوان: شارع الجامعة، بناية 12، الطابق 2<br>الهاتف: +000 000 0000<br>الدوام: يومياً 9:00 – 21:00</p>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap">© 2026 DentaCare. جميع الحقوق محفوظة.</div></footer>
+<a class="wa" id="waBtn" href="#" aria-label="واتساب">واتساب</a>
+<script src="js/main.js"></script>
+</body>
+</html>
